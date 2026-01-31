@@ -1,0 +1,195 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    background-color: #f8fafc;
+    color: #1f2937;
+  }
+  
+  /* HEADER */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 28px;
+    background-color: #2563eb;
+  }
+  
+  .logo {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: white;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqT0dAd7Oj1L2kNVnkcsBtbbSPAzi0WC_oX1_Mm4kqMw&s');
+    /* background-size: cover, cover disini untuk menyelimuti / menutupi seluruh area */
+    background-size: cover; 
+  }
+  
+  .nav a {
+    margin-left: 12px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    /* text-decoration: none; digunakan untuk menghilangkan garis bawah pada link (<a>) */
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+  }
+
+  /* nav a:hover digunakan Saat link (a) di dalam elemen .nav disentuh mouse maka ada efect rgb putih transparan dari 0.2 atau 20% dari tingkat transparannya */
+  .nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+  
+  /* SECTION */
+  .section {
+    min-height: 500px;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  /* HOME */
+  .home {
+    /* background: linear-gradient(to right, #2563eb, #3b82f6); digunakan untuk mengubah warna background semakin ke kanan warna menjadi beda */
+    background: linear-gradient(to right, #2563eb, #3b82f6);
+    color: white;
+  }
+  
+  .home h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  
+  /* PROFILE */
+  .profile {
+    background-color: white;
+  }
+  
+  .banner {
+    height: 180px;
+    /* background: linear-gradient(to right, #93c5fd, #bfdbfe); digunakan untuk mengubah warna background semakin ke kanan warna menjadi beda */
+    background: linear-gradient(to right, #93c5fd, #bfdbfe);
+    border-radius: 12px;
+    margin: 30px auto;
+    max-width: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #1e3a8a;
+    background-image: url('https://dcassetcdn.com/design_img/1374323/111332/111332_7052790_1374323_21e9cc49_image.jpg');
+    background-size: cover;
+  }
+
+  .banner p {
+    display: none;
+  }
+  
+  .profile-content {
+    max-width: 700px;
+    margin: auto;
+  }
+  
+  .profile-content h3 {
+    color: #2563eb;
+  }
+  
+  /* PORTFOLIO */
+  .portfolio {
+    background-color: #f1f5f9;
+  }
+  
+  .hq-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+  }
+  
+  .hq-item {
+    text-align: center;
+  }
+  
+  .circle {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #2563eb;
+    margin-bottom: 10px;
+  }
+  
+  .hq-item p {
+    font-weight: bold;
+  }
+  
+  /* MESSAGE US */
+  .message {
+    background-color: white;
+  }
+  
+  .message-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+  }
+  
+  .form {
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form label {
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  
+  .form input,
+  .form textarea {
+    margin-bottom: 12px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #cbd5f5;
+  }
+  
+  button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #1d4ed8;
+  }
+  
+  .result {
+    width: 320px;
+    border-radius: 10px;
+    background-color: #f1f5f9;
+    padding: 16px;
+    text-align: left;
+  }
+  
+  /* FOOTER */
+  .footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2563eb;
+    color: white;
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .message-wrapper,
+    .hq-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  
